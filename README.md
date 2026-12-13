@@ -7,6 +7,16 @@ Sentio One is a Windows desktop app for working with [Hermes Agent](https://gith
 
 This repository hosts Windows installers and the files used by the Sentio One updater. The desktop source code is maintained separately.
 
+## Chat in Sentio One
+
+**Dark mode** · A sample conversation about planning a podcast recording, with a table and a follow-up question.
+
+![Sentio One in dark mode showing the chat history, coastal recording plan and message composer](assets/chat-dark.png)
+
+**Light mode** · A sample coding conversation with an expanded Python snippet.
+
+![Sentio One in light mode showing a syntax-highlighted Python script for listing audio files](assets/chat-light.png)
+
 ## Install Sentio One
 
 1. Open the [latest release](https://github.com/TheophilusChinomona/sentio-desktop-releases/releases/latest) and expand **Assets**.
