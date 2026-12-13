@@ -1,4 +1,5 @@
-# Sentio One for Windows
+<p align="center"><img src="assets/sentio-one.png" width="96" alt="Sentio One yellow mascot"></p>
+<h1 align="center">Sentio One for Windows</h1>
 
 Sentio One is a Windows desktop app for working with [Hermes Agent](https://github.com/NousResearch/hermes-agent). Chat with agents, browse chat history, and switch between machines from one window.
 
@@ -29,6 +30,8 @@ For a manual installation, the **.exe** is the only file you need.
 
 ## Connect to an agent
 
+<p align="center"><img src="assets/startup.png" width="560" alt="Sentio One waiting for an agent to become ready during startup"></p>
+
 Sentio One is the desktop interface. A Hermes Agent backend runs the agent and its tools on your computer or a remote machine.
 
 - **On this computer**, choose **This device** and follow the setup prompts if a local installation is needed.
@@ -44,6 +47,10 @@ Open **Settings → About & Updates**. The desktop and each backend have indepen
 | --- | --- | --- |
 | The Windows app | **Sentio One Desktop** | Installs the desktop release on this PC and reopens the app. |
 | Hermes on one machine | **Hermes Agent Backends** | Updates and restarts Hermes on the machine you confirm. Running chats on that machine can be interrupted. |
+
+![About and Updates showing the desktop app and separate Hermes Agent backends](assets/updates.png)
+
+*Example machines and versions shown.*
 
 ### Update Sentio One Desktop
 
